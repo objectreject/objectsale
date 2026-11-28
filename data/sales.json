@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-27",
+  "scrapedAt": "2026-11-28",
   "source": "https://www.booksalefinder.com/CAS.html",
   "sales": [
     {
@@ -3987,6 +3987,40 @@
           "Volunteers may purchase before sale"
         ]
       }
+    },
+    {
+      "id": "X7053",
+      "city": "Woodland Hills",
+      "venue": "Woodland Hills Branch Library",
+      "address": "22200 Ventura Blvd",
+      "phone": "818-226-0017",
+      "lat": 34.1678517,
+      "lng": -118.6107461,
+      "occurrences": [
+        {
+          "start": "2026-12-04",
+          "end": "2026-12-05",
+          "headline": null,
+          "hours": [
+            {
+              "day": "Sat",
+              "open": "09:30",
+              "close": "15:00",
+              "raw": "9:30-4 Sat 9:30-3"
+            },
+            {
+              "day": "Thu",
+              "open": "03:00",
+              "close": "19:00",
+              "raw": "Preview: Thu 3-7pm"
+            }
+          ],
+          "notes": [
+            "7,000 books; 100% donated; 80% hardcover; sorted; not 'picked over' ; no buyer restrictions ; .50-$2"
+          ]
+        }
+      ],
+      "ongoing": null
     },
     {
       "id": "X1967",
