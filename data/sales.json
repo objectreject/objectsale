@@ -220,6 +220,34 @@
       }
     },
     {
+      "id": "X4789",
+      "city": "Burbank",
+      "venue": "Burbank Central Public Library",
+      "address": "110 N. Glenoaks Blvd",
+      "phone": "818-238-5600",
+      "lat": 34.1839279,
+      "lng": -118.3064904,
+      "occurrences": [
+        {
+          "start": "2027-02-20",
+          "end": "2027-02-20",
+          "headline": null,
+          "hours": [],
+          "notes": [
+            "11-4",
+            "5,000 books; 100% donated; 90% hardcover; sorted; Donation (minimum $2 each)",
+            "Valuable books sold online"
+          ]
+        }
+      ],
+      "ongoing": {
+        "hours": [],
+        "notes": [
+          "Library hours"
+        ]
+      }
+    },
+    {
       "id": "X11973",
       "city": "Chatsworth",
       "venue": "Chatsworth Branch Library",
@@ -3724,6 +3752,54 @@
         }
       ],
       "ongoing": null
+    },
+    {
+      "id": "X9746",
+      "city": "Tarzana",
+      "venue": "Encino-Tarzana Branch Library",
+      "address": "18231 Ventura Blvd",
+      "phone": "818-343-1983",
+      "lat": 34.166392,
+      "lng": -118.52986,
+      "occurrences": [
+        {
+          "start": "2026-12-11",
+          "end": "2026-12-12",
+          "headline": null,
+          "hours": [
+            {
+              "day": "Fri",
+              "open": "10:30",
+              "close": "16:00",
+              "raw": "Fri 10:30-4"
+            },
+            {
+              "day": "Sat",
+              "open": "10:00",
+              "close": "14:00",
+              "raw": "Sat 10-2"
+            },
+            {
+              "day": "Fri",
+              "open": "09:30",
+              "close": "22:30",
+              "raw": "Preview: Fri 9:30-10:30 Friends"
+            }
+          ],
+          "notes": [
+            "100% donated; sorted; no buyer restrictions ; $2",
+            "A small number of books may have been purchased by volunteers working the sale",
+            "Credit cards accepted, minimum $10"
+          ]
+        }
+      ],
+      "ongoing": {
+        "hours": [],
+        "notes": [
+          "Library hours",
+          "2,000 books; 80% donated; 50% hardcover; sorted; .50-$1"
+        ]
+      }
     },
     {
       "id": "X2268",
