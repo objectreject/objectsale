@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-15",
+  "scrapedAt": "2026-12-16",
   "source": "https://www.booksalefinder.com/CAS.html",
   "sales": [
     {
@@ -1472,6 +1472,87 @@
         ],
         "notes": []
       }
+    },
+    {
+      "id": "X6828",
+      "city": "North Hollywood",
+      "venue": "North Hollywood Amelia Earhart Library",
+      "address": "5211 Tujunga Ave",
+      "phone": "818-766-7185",
+      "lat": 34.1656672,
+      "lng": -118.3794033,
+      "occurrences": [
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "headline": null,
+          "hours": [
+            {
+              "day": "Sat",
+              "open": "11:00",
+              "close": "15:00",
+              "raw": "Sat 11-3"
+            },
+            {
+              "day": "Sat",
+              "open": "09:30",
+              "close": "23:00",
+              "raw": "Preview: Sat 9:30-11"
+            }
+          ],
+          "notes": [
+            "1,000 books; 100% donated; 35% hardcover; sorted; not 'picked over' ; no buyer restrictions ; .50-$1",
+            "Credit cards accepted"
+          ]
+        },
+        {
+          "start": "2027-04-17",
+          "end": "2027-04-17",
+          "headline": null,
+          "hours": [
+            {
+              "day": "Sat",
+              "open": "11:00",
+              "close": "15:00",
+              "raw": "Sat 11-3"
+            },
+            {
+              "day": "Sat",
+              "open": "09:30",
+              "close": "23:00",
+              "raw": "Preview: Sat 9:30-11"
+            }
+          ],
+          "notes": [
+            "1,000 books; 100% donated; 35% hardcover; sorted; not 'picked over' ; no buyer restrictions ; .50-$1",
+            "Credit cards accepted"
+          ]
+        },
+        {
+          "start": "2027-07-17",
+          "end": "2027-07-17",
+          "headline": null,
+          "hours": [
+            {
+              "day": "Sat",
+              "open": "11:00",
+              "close": "15:00",
+              "raw": "Sat 11-3"
+            },
+            {
+              "day": "Sat",
+              "open": "09:30",
+              "close": "23:00",
+              "raw": "Preview: Sat 9:30-11"
+            }
+          ],
+          "notes": [
+            "1,000 books; 100% donated; 35% hardcover; sorted; not 'picked over' ; no buyer restrictions ; .50-$1",
+            "Credit cards accepted"
+          ]
+        }
+      ],
+      "ongoing": null
     },
     {
       "id": "X7650",
@@ -2974,6 +3055,37 @@
             }
           ],
           "notes": []
+        }
+      ],
+      "ongoing": null
+    },
+    {
+      "id": "X764",
+      "city": "San Luis Obispo",
+      "venue": "San Luis Obispo Library",
+      "address": "995 Palm St",
+      "phone": null,
+      "lat": 35.2822634,
+      "lng": -120.662223,
+      "occurrences": [
+        {
+          "start": "2027-02-18",
+          "end": "2027-02-20",
+          "headline": null,
+          "hours": [
+            {
+              "day": "Sat",
+              "open": "09:00",
+              "close": "17:00",
+              "raw": "Sat 9-5"
+            }
+          ],
+          "notes": [
+            "Preview: Thu 9-noon, Friends; join at door",
+            "7,500 books; 80% donated; 75% hardcover; sorted; no buyer restrictions ; $1.50/inch; Sat: $5/bag",
+            "Higher value books sold online",
+            "Credit cards accepted"
+          ]
         }
       ],
       "ongoing": null
