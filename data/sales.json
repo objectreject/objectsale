@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-17",
+  "scrapedAt": "2026-12-18",
   "source": "https://www.booksalefinder.com/CAS.html",
   "sales": [
     {
@@ -367,6 +367,45 @@
         ],
         "notes": [
           "Second Hand Prose Book Store Behind Library on \"D\" Avenue"
+        ]
+      }
+    },
+    {
+      "id": "X2372",
+      "city": "Escondido",
+      "venue": "Escondido Public Library",
+      "address": "239 S. Kalmia St",
+      "phone": "760-839-4832",
+      "lat": 33.1208887,
+      "lng": -117.0797645,
+      "occurrences": [
+        {
+          "start": "2026-12-18",
+          "end": "2026-12-18",
+          "headline": null,
+          "hours": [],
+          "notes": [
+            "not 'picked over' ; no buyer restrictions",
+            "Half price in store"
+          ]
+        },
+        {
+          "start": "2026-12-26",
+          "end": "2026-12-26",
+          "headline": null,
+          "hours": [],
+          "notes": [
+            "not 'picked over' ; no buyer restrictions",
+            "Half price in store"
+          ]
+        }
+      ],
+      "ongoing": {
+        "hours": [],
+        "notes": [
+          "Mon-Sat 10:-4",
+          "1,000+ books; 100% donated; sorted; .50 and up",
+          "Credit cards accepted"
         ]
       }
     },
@@ -3892,57 +3931,6 @@
           "Library hours",
           "100% donated; sorted",
           "Large selection of fiction and nonfiction, including children's books"
-        ]
-      }
-    },
-    {
-      "id": "X1967",
-      "city": "Yorba Linda",
-      "venue": "The Book Corner",
-      "address": "4852 Lakeview Ave",
-      "phone": "714-693-5044",
-      "lat": 33.8908128,
-      "lng": -117.8106069,
-      "occurrences": [
-        {
-          "start": "2027-01-30",
-          "end": "2027-01-30",
-          "headline": null,
-          "hours": [
-            {
-              "day": "Sat",
-              "open": "10:00",
-              "close": "16:00",
-              "raw": "Sat 10-4"
-            }
-          ],
-          "notes": [
-            "50",
-            "Credit cards accepted"
-          ]
-        },
-        {
-          "start": "2027-09-25",
-          "end": "2027-09-26",
-          "headline": null,
-          "hours": [
-            {
-              "day": "Sat",
-              "open": "10:00",
-              "close": "16:00",
-              "raw": "Sat 10-4"
-            }
-          ],
-          "notes": [
-            "50",
-            "Credit cards accepted"
-          ]
-        }
-      ],
-      "ongoing": {
-        "hours": [],
-        "notes": [
-          "Members get 50% off in bookstore"
         ]
       }
     }
