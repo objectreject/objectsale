@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-19",
+  "scrapedAt": "2026-12-20",
   "source": "https://www.booksalefinder.com/CAS.html",
   "sales": [
     {
@@ -27,20 +27,6 @@
       "lat": 33.831904,
       "lng": -117.918771,
       "occurrences": [
-        {
-          "start": "2026-12-18",
-          "end": "2026-12-18",
-          "headline": null,
-          "hours": [
-            {
-              "day": "Fri",
-              "open": "11:00",
-              "close": "16:00",
-              "raw": "Friday 11-4"
-            }
-          ],
-          "notes": []
-        },
         {
           "start": "2027-01-15",
           "end": "2027-01-15",
@@ -379,16 +365,6 @@
       "lat": 33.1208887,
       "lng": -117.0797645,
       "occurrences": [
-        {
-          "start": "2026-12-18",
-          "end": "2026-12-18",
-          "headline": null,
-          "hours": [],
-          "notes": [
-            "not 'picked over' ; no buyer restrictions",
-            "Half price in store"
-          ]
-        },
         {
           "start": "2026-12-26",
           "end": "2026-12-26",
