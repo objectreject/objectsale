@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-21",
+  "scrapedAt": "2026-12-22",
   "source": "https://www.booksalefinder.com/CAS.html",
   "sales": [
     {
@@ -978,16 +978,6 @@
       "lng": -118.2574018,
       "occurrences": [
         {
-          "start": "2026-12-19",
-          "end": "2026-12-19",
-          "headline": null,
-          "hours": [],
-          "notes": [
-            "Sat 10-noon",
-            "1,000 books; 50% donated; 30% hardcover; not 'picked over' ; no buyer restrictions ; .75-$1"
-          ]
-        },
-        {
           "start": "2027-01-16",
           "end": "2027-01-16",
           "headline": null,
@@ -1607,23 +1597,6 @@
       "lat": 33.7988309,
       "lng": -118.3892081,
       "occurrences": [
-        {
-          "start": "2026-12-18",
-          "end": "2026-12-19",
-          "headline": null,
-          "hours": [
-            {
-              "day": "Sat",
-              "open": "10:00",
-              "close": "17:00",
-              "raw": "Sat 10-5"
-            }
-          ],
-          "notes": [
-            "25,000+ books; 95% donated; 70% hardcover; sorted; no buyer restrictions ; includes records, CDs, DVDs, books on CD; .50-$3",
-            "More valuable books removed to sell online"
-          ]
-        },
         {
           "start": "2027-01-15",
           "end": "2027-01-16",
